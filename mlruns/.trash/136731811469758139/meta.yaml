@@ -1,0 +1,7 @@
+artifact_location: file:///D:/captionModel2/clipCaption_04_06_multilingual/mlruns/136731811469758139
+creation_time: 1755153122865
+experiment_id: '136731811469758139'
+last_update_time: 1755322856671
+lifecycle_stage: deleted
+name: clip-captioning-lora-tuned
+tags: {}

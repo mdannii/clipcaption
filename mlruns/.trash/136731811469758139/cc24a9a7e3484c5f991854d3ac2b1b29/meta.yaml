@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/captionModel2/clipCaption_04_06_multilingual/mlruns/136731811469758139/cc24a9a7e3484c5f991854d3ac2b1b29/artifacts
+deleted_time: 1755322856671
+end_time: 1755153786903
+entry_point_name: ''
+experiment_id: '136731811469758139'
+lifecycle_stage: deleted
+run_id: cc24a9a7e3484c5f991854d3ac2b1b29
+run_name: gifted-fawn-905
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755153786840
+status: 4
+tags: []
+user_id: UsMain

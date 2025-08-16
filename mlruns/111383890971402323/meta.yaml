@@ -1,0 +1,6 @@
+artifact_location: file:///D:/captionModel2/clipCaption_04_03/mlruns/111383890971402323
+creation_time: 1753066776151
+experiment_id: '111383890971402323'
+last_update_time: 1753066776151
+lifecycle_stage: active
+name: clip-captioning-lora

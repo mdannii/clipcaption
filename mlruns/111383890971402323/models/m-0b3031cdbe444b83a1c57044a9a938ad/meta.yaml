@@ -1,0 +1,10 @@
+artifact_location: file:///D:/captionModel2/clipCaption_04_03/mlruns/111383890971402323/models/m-0b3031cdbe444b83a1c57044a9a938ad/artifacts
+creation_timestamp: 1754270972101
+experiment_id: '111383890971402323'
+last_updated_timestamp: 1754271017225
+model_id: m-0b3031cdbe444b83a1c57044a9a938ad
+model_type: null
+name: final_model
+source_run_id: b8af90ed459e4abb9c63cfd441c1d4a9
+status: 2
+status_message: null

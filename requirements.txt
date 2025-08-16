@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+peft
+pycocotools
+Pillow
+tqdm
+nltk
+evaluate
+mlflow
+streamlit 
+pandas 
+matplotlib

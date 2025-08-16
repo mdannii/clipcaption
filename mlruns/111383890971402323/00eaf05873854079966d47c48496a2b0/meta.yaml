@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/captionModel2/clipCaption_04_03/mlruns/111383890971402323/00eaf05873854079966d47c48496a2b0/artifacts
+end_time: 1755324609363
+entry_point_name: ''
+experiment_id: '111383890971402323'
+lifecycle_stage: active
+run_id: 00eaf05873854079966d47c48496a2b0
+run_name: bustling-flea-454
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755324592459
+status: 3
+tags: []
+user_id: UsMain
